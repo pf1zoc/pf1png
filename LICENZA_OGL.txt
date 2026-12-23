@@ -1463,4 +1463,4 @@ Vendetta dell'Inferno: L'Inferno Giunge a Westcrown: © 2020, Giochiuniti, srl; 
 Stella Infranta: Saga Completa: © 2020, Giochiuniti, srl; Authors: James Jacobs, Benjamin Bruck, Craig Campbell, Adam Daigle, Amanda Hamon, Greg A. Vaughan, Bill Ward and James Wilbur; Edizione Italiana: a cura di Wyrd Edizioni; Autori: Massimo Cranchi, Elisabetta Albini, Roberto Pecoraro, Daniele Cella, Chiara Fattorelli, Alessandro Nosenzo e Federico Burchianti.
 
 PF1PNG
-PF1PNG v2.27: © 2026, Andrea Zocc; generatore di PNG basato su Golarion Insider (https://golarion.altervista.org/).
+PF1PNG: © 2026, Andrea Zocc; generatore di PNG basato su Golarion Insider (https://golarion.altervista.org/).
